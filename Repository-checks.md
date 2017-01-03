@@ -17,6 +17,7 @@ Their messages are used as headings and
 <!-- MarkdownTOC depth=2 autolink=true bracket=round indent="  " -->
 
 - [Failures](#failures)
+  - [Missing a README file](#missing-a-readme-file)
   - [No semantic version tags found](#no-semantic-version-tags-found)
 - [Warnings](#warnings)
   - [Only found pre-release tags.](#only-found-pre-release-tags)
@@ -26,6 +27,15 @@ Their messages are used as headings and
 ---
 
 # Failures
+
+## Missing a README file
+
+Every package must have a readme
+that informs users of what they can expect from the package.
+You should include information on what the package does,
+how it can be used and any other information you think is useful.
+For color schemes and themes,
+screenshots are greatly appreciated.
 
 ## No semantic version tags found
 
