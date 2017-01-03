@@ -42,6 +42,7 @@ Their messages are used as headings and
   - [Resource Files](#resource-files)
     - [The binding {} is also defined in default bindings but is masked with a 'context'](#the-binding--is-also-defined-in-default-bindings-but-is-masked-with-a-context)
     - [It is not advised to specify mousemaps](#...)
+    - ['.sublime-syntax' support has been added in build 3092](#...)
   - [Package Control](#package-control-1)
     - ['.no-sublime-package' is defined. Please verify that it is *really* necessary](#no-sublime-package-is-defined-please-verify-that-it-is-really-necessary)
     - ['.no-sublime-package' is defined, but no other resource file can make use of it](#no-sublime-package-is-defined-but-no-other-resource-file-can-make-use-of-it)
@@ -226,6 +227,20 @@ In order not to create conflicts with other packages
 (and the built-in bindings),
 do not define bindings by default
 and let the user manage them instead.
+
+### '.sublime-syntax' support has been added in build 3092 [...]
+
+[...] and there is no '.tmLanguage' fallback file
+
+In your `sublime_text` version selector,
+you should write that the package
+requires at least build 3092
+because it defines a `.sublime-syntax` file
+without a `.tmLanguage` replacement file
+for older builds in place.
+
+Because package_reviewer does not look at the repository submission,
+this might be a false positive.
 
 ## Package Control
 
