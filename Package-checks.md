@@ -39,6 +39,7 @@ Their messages are used as headings and
     - [The package contains {} Python file\(s\), but none of them are in the package root](#...)
     - [The package does not define any file that interfaces with Sublime Text](#the-package-does-not-define-any-file-that-interfaces-with-sublime-text)
     - ['.sublime-package' files have no business being inside a package](#sublime-package-files-have-no-business-being-inside-a-package)
+    - ['.sublime-workspace' files contain session data](#...)
 - [Warnings](#warnings)
   - [Resource Files](#resource-files)
     - [The binding {} is also defined in default bindings but is masked with a 'context'](#the-binding--is-also-defined-in-default-bindings-but-is-masked-with-a-context)
@@ -205,6 +206,15 @@ Package Control will download a snapshot of the repo
 and use that as base
 for creating a '.sublime-package' archive
 on the user's machine.
+
+### '.sublime-workspace' files contain session data [...]
+
+[...] and should never be submitted to version control
+
+As mentioned in the message,
+these files should never be shared with anyone or anything
+and immediately added to your `*.gitignore`.
+Take a look for yourself.
 
 ---
 
